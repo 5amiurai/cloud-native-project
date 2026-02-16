@@ -1,0 +1,47 @@
+
+================================================================================
+DATASET ANALYSIS SUMMARY REPORT
+Generated: 2026-02-16 00:41:22
+Running in Docker Container: 67871c4fa99b
+================================================================================
+
+1. DATASET OVERVIEW
+   - Total recipes: 7806
+   - Number of diet types: 5
+   - Number of cuisines: 19
+   - Diet types: paleo, vegan, keto, mediterranean, dash
+
+2. AVERAGE MACRONUTRIENT CONTENT BY DIET TYPE
+               Protein(g)  Carbs(g)  Fat(g)
+Diet_type                                  
+dash                69.28    160.54  101.15
+keto               101.27     57.97  153.12
+mediterranean      101.11    152.91  101.42
+paleo               88.67    129.55  135.67
+vegan               56.16    254.00  103.30
+
+3. HIGHEST PROTEIN DIET
+   - Diet type: keto
+   - Average protein: 101.27g
+
+4. MOST COMMON CUISINES BY DIET TYPE
+Diet_type
+dash                  american
+keto                  american
+mediterranean    mediterranean
+paleo                 american
+vegan                 american
+
+5. NEW METRICS CREATED
+   - Protein-to-Carbs ratio: Protein(g) / Carbs(g)
+   - Carbs-to-Fat ratio: Carbs(g) / Fat(g)
+
+6. VISUALIZATIONS GENERATED
+   - average_macronutrients_bar.png
+   - macronutrient_heatmap.png
+   - top_protein_recipes_scatter.png
+   - macronutrient_distributions.png
+
+================================================================================
+ANALYSIS COMPLETE
+================================================================================

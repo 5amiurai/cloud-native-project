@@ -1,0 +1,18 @@
+======================================================================
+SERVERLESS FUNCTION ANALYSIS SUMMARY
+======================================================================
+
+Timestamp: 2026-02-15 20:41:52
+Total Recipes Analyzed: 7806
+Highest Protein Diet: keto
+Average Protein: 101.27g
+
+Average Macronutrients by Diet Type:
+----------------------------------------------------------------------
+dash: Protein=69.28g, Carbs=160.54g, Fat=101.15g
+keto: Protein=101.27g, Carbs=57.97g, Fat=153.12g
+mediterranean: Protein=101.11g, Carbs=152.91g, Fat=101.42g
+paleo: Protein=88.67g, Carbs=129.55g, Fat=135.67g
+vegan: Protein=56.16g, Carbs=254.00g, Fat=103.30g
+
+======================================================================

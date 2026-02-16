@@ -1,0 +1,27 @@
+# Docker Compose configuration for Task 2
+# Simulates deployment and orchestration
+
+version: '3.8'
+
+services:
+  diet-analysis:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: diet-analysis:latest
+    container_name: diet-analysis-container
+    volumes:
+      # Mount current directory to persist output files
+      - ./output:/app/output
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: on-failure
+    # Optional: Add resource limits
+    deploy:
+      resources:
+        limits:
+          cpus: '1.0'
+          memory: 512M
+        reservations:
+          cpus: '0.5'
+          memory: 256M

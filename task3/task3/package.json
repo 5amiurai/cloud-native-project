@@ -1,0 +1,11 @@
+{
+  "name": "task3-serverless-simulation",
+  "version": "1.0.0",
+  "description": "Local Azure development environment for Task 3",
+  "scripts": {
+    "start:azurite": "azurite --silent --location ./azurite-data --debug ./azurite-debug.log"
+  },
+  "dependencies": {
+    "azurite": "^3.29.0"
+  }
+}
